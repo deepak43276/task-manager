@@ -1,0 +1,129 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: #f7f9fa;
+  color: #222;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px 32px 24px 32px;
+  box-shadow: 0 8px 32px rgba(0,0,0,.08), 0 1.5px 6px 0 rgba(60,72,88,.13);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #294967;
+  font-weight: 600;
+}
+
+input, select, textarea, button {
+  font-size: 1rem;
+  font-family: inherit;
+  border-radius: 6px;
+  border: 1.5px solid #dbe3ec;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  outline: none;
+  background: #f9fbfd;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #5893ec;
+}
+
+button {
+  background: linear-gradient(90deg,#4099ff, #6fecb3 80%);
+  color: #fff;
+  border: none;
+  padding: 11px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+
+button:active {
+  box-shadow: 0 3px 6px rgba(0,0,0,.10);
+}
+
+a {
+  color: #4996fa;
+  text-decoration: none;
+  margin-right: 8px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.table-container {
+  background: #f8fafb;
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+}
+
+th, td {
+  text-align: left;
+  padding: 14px 8px;
+  border-bottom: 1px solid #ececec;
+}
+
+th {
+  background: #f3f6fc;
+  font-weight: 500;
+  color: #425466;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
